@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.pyc
+mirpur_live.txt
+mirpur_replay.txt
